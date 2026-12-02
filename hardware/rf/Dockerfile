@@ -1,5 +1,5 @@
 # openEMS (FDTD) + Python bindings, headless. Build: docker build -t horae-openems hardware/rf
-FROM ubuntu:24.04@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b
+FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && apt-get install -y --no-install-recommends build-essential cmake git ca-certificates \
     libhdf5-dev libvtk9-dev libboost-all-dev libcgal-dev libtinyxml-dev python3-dev python3-pip python3-numpy \
